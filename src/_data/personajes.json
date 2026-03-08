@@ -234,7 +234,7 @@
     "estatus": "neutral"
   },
   "korrin-mandibula": {
-    "nombre": "Korrin “Mandíbula” Baervan",
+    "nombre": "Korrin \"Mandíbula\" Baervan",
     "raza": "Enano",
     "rol": "Veterano (violento)",
     "faccion": "Presos de Everlund",
@@ -266,11 +266,35 @@
     "estatus": "neutral"
   },
   "duquesa": {
-    "nombre": "“La Duquesa”",
+    "nombre": "\"La Duquesa\"",
     "raza": "Elfa (contención especial)",
     "rol": "Amenaza clasificada",
     "faccion": "Activos de la Orden / prisión de Everlund",
     "descripcion": "Presa bajo contención y protocolos especiales. Información incompleta por censura.",
     "estatus": "neutral"
+  },
+  "saylan": {
+    "nombre": "Saylan Merrow",
+    "raza": "Humana",
+    "rol": "Suboficial de intendencia",
+    "faccion": "Orden del Martillo Carmesí",
+    "descripcion": "Sargenta de armamento de la Orden. Seca, meticulosa y con poca paciencia para las interpretaciones creativas del inventario.",
+    "estatus": "autoridad"
+  },
+  "vaszryn": {
+    "nombre": "Vaszryn Xorlarrin",
+    "raza": "Drow",
+    "rol": "Nigromante de campo",
+    "faccion": "Casa Xorlarrin",
+    "descripcion": "Mago drow de Casa Xorlarrin encontrado comandando una vanguardia mixta en la ribera del Rauvin. Capaz de reanimar caídos en combate.",
+    "estatus": "enemigo"
+  },
+  "gorthas": {
+    "nombre": "Gorthas Rota-Noche",
+    "raza": "Orco",
+    "rol": "Chamán de vanguardia",
+    "faccion": "Reino Muchas-Flechas",
+    "descripcion": "Chamán orco que lideraba la avanzadilla en la ribera del Rauvin. Cayó en combate contra el grupo.",
+    "estatus": "enemigo"
   }
 }
