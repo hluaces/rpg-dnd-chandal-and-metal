@@ -49,6 +49,16 @@ breadcrumbs:
 - **Obould XVII**: Orco, muerto. Rey del clan Muchas-Flechas. Su muerte inicia la guerra.
 - **Hartusk I**: Orco. Caudillo usurpador. Actual líder de los Muchas-Flechas.
 
+## Presos de Everlund
+
+Compañeros de celda y otros reclusos que los PJ conocieron en la prisión de Everlund antes del ritual del Vínculo.
+
+- **Capitán Tan**: Halfling pirata y contrabandista. Carismático y escurridizo; siempre busca la ocasión para fugarse.
+- **Gruñido Lunar**: Semi-orca cambiaformas. Encadenada con ataduras arcanas, habla poco y respeta la fuerza por encima de cualquier ley.
+- **Korrin "Mandíbula" Baervan**: Enano veterano de guerra. Lleva un bozal claveteado; respeta la jerarquía militar pero tiene una conducta violenta e impredecible.
+- **Sor Vadria de Lantan**: Gnoma artificiera. Experta en explosivos y mecanismos; habla sin parar de su "teoría logística".
+- **Xenna Fuego de Ónice**: Goliat clériga de Surtur. Encerrada en una celda con círculo gélido; marcada por la Orden, desea romper el Vínculo.
+
 ## Tramas de los PJs
 
 ### Jugadores

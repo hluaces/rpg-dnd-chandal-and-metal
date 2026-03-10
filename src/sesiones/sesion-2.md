@@ -18,7 +18,23 @@ En la sesión 2 se cerró el cliffhanger de la Duquesa, se formó la escuadra, s
 
 ## Apertura — Antes de empezar a jugar
 
-Antes de retomar la partida, cada jugador respondió en mesa una pregunta sobre cómo procesa su personaje lo vivido en la sesión anterior. Las respuestas quedaron entre los jugadores. Lo que importa es que esa ronda existió y dejó huella en cómo cada uno fue jugando el resto de la sesión.
+Antes de retomar la partida, cada jugador respondió en mesa una pregunta sobre cómo procesa su personaje lo vivido en la sesión anterior.
+
+**{% pj "velyndra" %}Velyndra{% endpj %}** — *Tu antigua casa ha desaparecido; en la audiencia oíste nombres de matriarcas que ahora son pasado. ¿Cómo se siente Velyndra al entender que T'Sarran ya no existe como hogar? ¿Qué significa eso para ella?*
+
+Confundida. Quiere saber qué ha pasado y por qué.
+
+**{% pj "kaelvorn" %}Kael'Vorn{% endpj %}** — *Has visto a tu patrón moverse por detrás de la Orden, {% pj "rakrit" %}Rakrit{% endpj %} y el Vínculo. ¿Qué cree Kael que está haciendo realmente Mask? ¿Por qué? ¿Y cómo se alinea eso con sus propias ambiciones?*
+
+Cree que Mask intenta desmontar la jerarquía de Helm para colocar a otro líder en lugar de {% pj "rakrit" %}Rakrit{% endpj %}. Él planea hacerse con el poder y eventualmente traicionar a Mask.
+
+**{% pj "glup-glup" %}Glup-Glup{% endpj %}** — *Hasta ahora solo Glup-Glup había visto al dios de las gotas. {% pj "rakrit" %}Rakrit{% endpj %} parece haberlo percibido también, señalándolo incluso. ¿Qué pasa por la cabeza de Glup-Glup al ver que otro mortal lo ha visto?*
+
+Entiende que la gente de la superficie es "primitiva" y no comprende al dios de las gotas. Pero {% pj "rakrit" %}Rakrit{% endpj %}, por su inocencia de niño, pudo percibirlo sin condicionantes. Además, lo que los guardias llamaron "profanación del bautizo" era en realidad un rito propio de Glup-Glup — el rito de la bailación — en el que pensaba que iban a sacrificar al niño.
+
+**{% pj "drazkyn" %}Drazkyn{% endpj %}** — *Te has visto envuelto en una trama política que no empezó contigo. Orden, drow, guerra. ¿Qué piensa Drazkyn de todo esto? ¿Cree que puede ser el camino hacia la libertad que le han prometido, o solo otra jaula distinta?*
+
+Confía en que la Orden cumpla la promesa de libertad. Por lo demás, todo le da igual. Cumplir el contrato y seguir adelante.
 
 ## Barracones — Briefing y formación de escuadra
 
