@@ -18,10 +18,10 @@
     "M2":  { "x": 1020, "y": 65,  "terrain": "mountain", "label": "2" },
 
     "R1":  { "x": 140,  "y": 330, "terrain": "river",  "label": "1", "desc": "El primer cruce del Rauvin. Guardias, refugiados y una avanzadilla orca en el bosque, todos bloqueándose mutuamente — hasta que los PJs intervinieron. Glup-Glup empujó el ferry a nado; el resto emboscó al otro lado. Nigromante drow, ballesteros duergar, un chamán orco. Drazkyn cayó. Un orco escapó." },
-    "R2":  { "x": 230,  "y": 325, "terrain": "river",  "label": "2", "desc": "Navegáis río arriba en la balsa que los refugiados dejaron atrás. Las aguas son oscuras y no hacen ruido suficiente para tapar el resto." },
-    "R3":  { "x": 320,  "y": 320, "terrain": "river",  "label": "3" },
+    "R2":  { "x": 230,  "y": 325, "terrain": "river",  "label": "2", "desc": "Acampasteis aquí la primera noche en el río. Glup-Glup encontró una mano cortada con una espada en el fondo. El agua de las cantimploras burbujeó sola y Kael vio algo en un charco derramado: un pez con seis brazos y tres ojos. Glup-Glup dijo que era su dios. Al día siguiente, tres merrows atacaron la balsa. Uno escapó con un ojo menos." },
+    "R3":  { "x": 320,  "y": 320, "terrain": "river",  "label": "3", "desc": "El Rauvin se desbordó aquí. El agua subió hasta hacer la navegación imposible. Un cuerpo de soldado de la Orden chocó contra la barca con un mensaje sellado: la línea del río ha caído. Abandonasteis la balsa y bajasteis a la carretera." },
     "R4":  { "x": 410,  "y": 315, "terrain": "river",  "label": "4" },
-    "R5":  { "x": 500,  "y": 310, "terrain": "river",  "label": "5" },
+    "R5":  { "x": 500,  "y": 310, "terrain": "river",  "label": "Paso del Fresno", "desc": "Puesto de Vigía de Olostin, también llamado Paso del Fresno. Según el mensaje del Capitán Durgaut, cayó hace días. No hubo señal de fuego ni mensajero. Lo supieron por el humo." },
     "R6":  { "x": 590,  "y": 305, "terrain": "river",  "label": "6" },
     "R7":  { "x": 680,  "y": 300, "terrain": "river",  "label": "7" },
     "R8":  { "x": 770,  "y": 295, "terrain": "river",  "label": "8" },
@@ -30,8 +30,8 @@
     "R11": { "x": 1060, "y": 275, "terrain": "river",  "label": "11" },
 
     "C1":  { "x": 140,  "y": 450, "terrain": "road",   "label": "1" },
-    "C2":  { "x": 240,  "y": 445, "terrain": "road",   "label": "2" },
-    "C3":  { "x": 340,  "y": 440, "terrain": "road",   "label": "3" },
+    "C2":  { "x": 240,  "y": 445, "terrain": "road",   "label": "2", "desc": "Caravana muerta en el camino. Bueyes parados, cuerpos envenenados con veneno de araña drow. Drazkyn lo identificó. Había algo más: una harina invisible que no lograsteis descifrar. Os llevasteis el carro y las provisiones." },
+    "C3":  { "x": 340,  "y": 440, "terrain": "road",   "label": "3", "desc": "Emboscada drow. Una lluvia de saetas cayó sobre el carro. Drazkyn se hizo pasar por la Patrulla 66 de los Xar'larrin. No coló del todo. Velyndra flanqueó en silencio. Kael cayó. Pero ganasteis, y en el pergamino de la líder encontrasteis un nombre que no debería estar ahí: Irae T'Sarran." },
     "C4":  { "x": 440,  "y": 435, "terrain": "road",   "label": "Lhuvenhead", "desc": "Pueblo fluvial cuarenta millas río arriba de Everlund. Muelles decrépitos y tabernas para gente del río; también retiro veraniego de quienes tienen con qué pagarlo. Un lugar que parece creer que la guerra pasa por otro sitio." },
     "C5":  { "x": 540,  "y": 430, "terrain": "road",   "label": "5" },
     "C6":  { "x": 640,  "y": 425, "terrain": "road",   "label": "6" },
@@ -94,7 +94,7 @@
     { "from": "C10",     "to": "sundabar" },
     { "from": "M2",      "to": "sundabar" }
   ],
-  "playerPosition": "R2",
-  "visitedPath": ["everlund", "R1", "R2"],
-  "visited": ["everlund", "R1"]
+  "playerPosition": "C3",
+  "visitedPath": ["everlund", "R1", "R2", "R3", "C2", "C3"],
+  "visited": ["everlund", "R1", "R2", "R3", "C2"]
 }

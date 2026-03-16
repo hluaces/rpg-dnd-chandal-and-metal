@@ -91,11 +91,27 @@
   },
   "irae": {
     "nombre": "Irae T'Sarran",
-    "raza": "Drow (fallecida)",
-    "rol": "Antigua Matriarca",
+    "raza": "Drow",
+    "rol": "Matriarca (estado desconocido)",
     "faccion": "Casa T'Sarran",
-    "descripcion": "Antigua matriarca de una casa de espías, diplomáticos y fanáticos religiosos aniquilada en años recientes. Velyndra descubrió su muerte cuando Haldo y Brel se lo comunicaron.",
-    "estatus": "fallecida"
+    "descripcion": "Antigua matriarca de Casa T'Sarran. Brel dijo que estaba muerta y la casa destruida. Pero su firma apareció en un pergamino de órdenes de una patrulla drow activa, con letra temblorosa, como trazada por dedos que no recuerdan sujetar una pluma.",
+    "estatus": "enemigo"
+  },
+  "velina": {
+    "nombre": "Velina T'Sarran",
+    "raza": "Drow",
+    "rol": "Hechicera de Sombras, Maestra de Campo",
+    "faccion": "Casa T'Sarran",
+    "descripcion": "Gemela de Velasta. Hechicera de sombras y comandante operativa de las células T'Sarran en superficie. Firma las órdenes de caza contra Drazkyn y Velyndra.",
+    "estatus": "enemigo"
+  },
+  "velasta": {
+    "nombre": "Velasta T'Sarran",
+    "raza": "Drow",
+    "rol": "Capitana de batida",
+    "faccion": "Casa T'Sarran",
+    "descripcion": "Capitana de una célula de cazadoras T'Sarran en superficie. Lideraba la patrulla que emboscó al grupo en la carretera. Cayó en combate.",
+    "estatus": "fallecido"
   },
   "obould": {
     "nombre": "Obould XVII",

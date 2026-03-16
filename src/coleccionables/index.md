@@ -200,11 +200,39 @@ title: 'Coleccionables'
     <select id="tema-filter" class="filter-select" aria-label="Filtrar por tema">
       <option value="">Todos los temas</option>
       <option value="Vínculo Carmesí">Vínculo Carmesí</option>
+      <option value="La Guerra">La Guerra</option>
+      <option value="Batida Drow">Batida Drow</option>
     </select>
   </div>
 </div>
 
 <div id="collectible-container" class="collectible-grid">
+  <a href="/coleccionables/batida-drow_1_pergamino/" class="collectible-card" data-tipo="Documento Oficial" data-tema="Batida Drow" data-sesion="3">
+    <div class="collectible-ornament">◈</div>
+    <div class="collectible-header">
+      <div class="collectible-tags">
+        <span class="tag tag-tipo">Documento Oficial</span>
+        <span class="tag tag-tema" style="background: rgba(107, 76, 154, 0.15); border-color: rgba(107, 76, 154, 0.4); color: #6b4c9a;">Batida Drow</span>
+      </div>
+      <div class="collectible-meta">Sesión 3</div>
+    </div>
+    <h2 class="collectible-title">Órdenes de la Célula Séptima</h2>
+    <p class="collectible-excerpt">Órdenes de Velina T'Sarran halladas en el cuerpo de Velasta. Dos presas: un asesino y una desertora. Al pie, una firma que no debería estar ahí.</p>
+  </a>
+
+  <a href="/coleccionables/orden-rauvin_1_mensaje/" class="collectible-card" data-tipo="Documento Oficial" data-tema="La Guerra" data-sesion="3">
+    <div class="collectible-ornament">◈</div>
+    <div class="collectible-header">
+      <div class="collectible-tags">
+        <span class="tag tag-tipo">Documento Oficial</span>
+        <span class="tag tag-tema">La Guerra</span>
+      </div>
+      <div class="collectible-meta">Sesión 3</div>
+    </div>
+    <h2 class="collectible-title">Orden de retirada del Rauvin</h2>
+    <p class="collectible-excerpt">Mensaje sellado del Capitán Durgaut hallado en un cadáver arrastrado por el río. La línea del Rauvin ya no existe. Moved de noche y rezad a quien os dé la gana.</p>
+  </a>
+
   <a href="/coleccionables/vinculo-carmesi_1_hechizo-original/" class="collectible-card" data-tipo="Hechizo" data-tema="Vínculo Carmesí" data-sesion="0">
     <div class="collectible-ornament">◈</div>
     <div class="collectible-header">

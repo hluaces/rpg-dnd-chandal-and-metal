@@ -65,12 +65,7 @@ module.exports = function (eleventyConfig) {
       tooltipContent += `<span class="pj-tooltip-vinculo">⚔ ${vinculo}</span>`;
     }
 
-    return `<span class="pj-wrapper pj-${estatus}" data-pj="${key}">
-    <strong class="pj-nombre">${textoMostrado}</strong>
-    <span class="pj-tooltip" role="tooltip">
-      ${tooltipContent}
-    </span>
-  </span>`;
+    return `<span class="pj-wrapper pj-${estatus}" data-pj="${key}"><strong class="pj-nombre">${textoMostrado}</strong><span class="pj-tooltip" role="tooltip">${tooltipContent}</span></span>`;
   });
 
   return {

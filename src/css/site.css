@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 :root {
   --bg-dark: #0d0a0b;
@@ -1135,11 +1135,151 @@ pre code {
   border-top: 1px solid var(--border);
 }
 
+/* ========================================
+   COLLECTIBLE DOCUMENT VARIANTS
+   ======================================== */
+
+/* Waterlogged (military dispatch, water-damaged) */
+.card--waterlogged {
+  background:
+    linear-gradient(to bottom, #d8dce0, #c4c8c0),
+    repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,.01) 10px, rgba(0,0,0,.01) 20px);
+  border: 2px solid rgba(100, 115, 130, 0.35);
+  border-top: 3px solid rgba(100, 115, 130, 0.5);
+  color: rgba(31, 22, 18, 0.7);
+  position: relative;
+  overflow: hidden;
+}
+
+.card--waterlogged::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  width: 70%;
+  height: 60%;
+  background: radial-gradient(ellipse at 40% 50%, rgba(100, 130, 160, 0.12) 0%, rgba(100, 130, 160, 0.06) 40%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card--waterlogged > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card--waterlogged h1,
+.card--waterlogged h2,
+.card--waterlogged h3 {
+  color: rgba(31, 22, 18, 0.75);
+}
+
+.card--waterlogged a {
+  color: rgba(90, 100, 115, 0.85);
+}
+
+/* Underdark (drow orders on cured rothe skin) */
+.card--underdark {
+  background:
+    linear-gradient(to bottom, #1a1520, #231e2c),
+    repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(107, 76, 154, 0.02) 10px, rgba(107, 76, 154, 0.02) 20px);
+  color: var(--paper);
+  border: 2px solid rgba(107, 76, 154, 0.3);
+  border-top: 3px solid #4a3570;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.card--underdark h1,
+.card--underdark h2,
+.card--underdark h3 {
+  color: var(--paper);
+}
+
+.card--underdark strong,
+.card--underdark b {
+  color: var(--paper);
+}
+
+.card--underdark a {
+  color: #6b4c9a;
+}
+
+.card--underdark a:hover {
+  color: #8a6ec0;
+}
+
+/* Cracked wax seal */
+.wax-seal--cracked {
+  background: radial-gradient(circle, rgba(139, 26, 26, 0.8) 0%, rgba(90, 15, 15, 0.85) 100%);
+  box-shadow: 0 4px 12px rgba(139, 26, 26, 0.35), inset 0 -2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.wax-seal--cracked::after {
+  content: '';
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: rgba(0, 0, 0, 0.5);
+  transform: rotate(25deg);
+  box-shadow: 0 1px 0 rgba(139, 26, 26, 0.4), 0 -1px 0 rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+/* Black/drow wax seal */
+.wax-seal--black {
+  background: radial-gradient(circle, #2a1e35 0%, #150e1c 100%);
+  box-shadow: 0 4px 12px rgba(30, 15, 45, 0.6), inset 0 -2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.wax-seal--black .seal-symbol {
+  color: #6b4c9a;
+}
+
+/* Unstable handwriting (Irae's trembling signature) */
+.handwriting-unstable {
+  font-family: 'Caveat', cursive, serif;
+  font-size: 1.15em;
+  font-style: italic;
+  transform: skewX(-1.5deg) skewY(0.5deg);
+  display: inline-block;
+  letter-spacing: 0.02em;
+}
+
+.handwriting-unstable--tremor {
+  animation: tremor 0.15s infinite alternate;
+}
+
+@keyframes tremor {
+  0% { transform: skewX(-1.5deg) skewY(0.5deg) translateX(0); }
+  100% { transform: skewX(-0.5deg) skewY(-0.3deg) translateX(0.5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .handwriting-unstable--tremor {
+    animation: none;
+    transform: skewX(-1.5deg) skewY(0.5deg);
+  }
+}
+
 /* ----------------------------------------
-   EXPEDIENTES: Responsive
+   EXPEDIENTES + COLLECTIBLES: Responsive
    ---------------------------------------- */
 
 @media (max-width: 768px) {
+
+  .wax-seal--cracked,
+  .wax-seal--black {
+    position: static;
+    transform: none;
+    margin: 0.75rem auto;
+  }
+
+  .card--underdark,
+  .card--waterlogged {
+    padding: 1rem;
+  }
   .doc-classified {
     margin: -0.5rem -0.5rem 1.5rem;
     border-width: 2px;
