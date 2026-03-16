@@ -35,9 +35,9 @@ Al inicio de la sesión el grupo subió al nivel 3. Cada uno llegó con algo nue
 
 {% pj "kaelvorn" %}Kael'Vorn{% endpj %} eligió sus nuevas invocaciones: *Máscara de las Mil Caras*, que le permite adoptar cualquier apariencia a voluntad, y *Descarga Agónica*, que añade su personalidad al daño de la descarga sobrenatural. También aprendió *Sirviente Invisible*.
 
-{% pj "glup-glup" %}Glup-Glup{% endpj %} ganó puntos de concentración: ráfagas de golpes encadenados, desengancharse de enemigos y esprintar como acción adicional. Eligió el camino del Ser Astral — los brazos espectrales ahora responden cuando los invoca. También aprendió a desviar ataques cuerpo a cuerpo y a distancia con las manos desnudas.
+{% pj "glup-glup" %}Glup-Glup{% endpj %} ganó puntos de concentración: ráfagas de golpes encadenados, destrabarse de enemigos y esprintar como acción adicional.
 
-{% pj "drazkyn" %}Drazkyn{% endpj %} ganó la Acción Astuta: esconderse, desengancharse o esprintar como acción adicional en cada turno.
+{% pj "drazkyn" %}Drazkyn{% endpj %} ganó la Acción Astuta: esconderse, destrabarse o esprintar como acción adicional en cada turno.
 
 {% pj "velyndra" %}Velyndra{% endpj %} ganó la misma Acción Astuta que {% pj "drazkyn" %}Drazkyn{% endpj %}.
 
